@@ -20,7 +20,11 @@ Recomendaciones de Cloud IAM
 
 Servicios de cómputo de la nube
 - Compute Engine: Servicio orientado a máquinas virtuales. Infraestructura como servicio (Iaas) infrastructure as a service
+
 - Kubernetes Engine: Plataforma de código abierto para orquestar contenedores que automatiza el despliegue, el escalado y la administración de aplicaciones de grupos de servidores.
+
 - Cloud Run: Es una plataforma sin servidor (serverless) totalmente gestionada por GCP que permite ejecutar contenedores, código fuente y funciones basadas en eventos sin necesidad de administrar servidores ni clústers. 
-- App Engine:
-- Cloud Functions:
+
+- App Engine: Es una plataforma sin servidores Paas (Platform as a service) plataforma como servicio es un modelos de computación en la nube en el que el proveedor te da un modelo listo para crear, probar, desplegar y administrar aplicaciones sin que tengas que configurar servidores sistemas operativos ni redes por tu cuenta.
+
+- Cloud Run Functions: Un servicio de de cómputo serverless (Sin servidores) para ejecutar pequeños fragmentos de código en respuesta a eventos o peticiones HTTP sin administrar servidores e infraestructura.
