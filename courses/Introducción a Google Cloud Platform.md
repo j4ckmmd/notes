@@ -28,3 +28,10 @@ Servicios de cómputo de la nube
 - App Engine: Es una plataforma sin servidores Paas (Platform as a service) plataforma como servicio es un modelos de computación en la nube en el que el proveedor te da un modelo listo para crear, probar, desplegar y administrar aplicaciones sin que tengas que configurar servidores sistemas operativos ni redes por tu cuenta.
 
 - Cloud Run Functions: Un servicio de de cómputo serverless (Sin servidores) para ejecutar pequeños fragmentos de código en respuesta a eventos o peticiones HTTP sin administrar servidores e infraestructura.
+
+Compute Engine - Infraestructura como servicio (IaaS)
+Tipos predefinidos o personalizados de máquinas:
+- CPU virtuales (núcleos) y memoria (RAM)
+- Discos persistentes: HDD, SSD Y SSD local
+- Herramientas de redes
+- Linux p Windows
