@@ -18,3 +18,9 @@ Recomendaciones de Cloud IAM
 - Audita continuamente los cambios
 - Controla quién puede cambiar las políticas y grupos
 
+Servicios de cómputo de la nube
+- Compute Engine: Servicio orientado a máquinas virtuales. Infraestructura como servicio (Iaas) infrastructure as a service
+- Kubernetes Engine:
+- Cloud Run: 
+- App Engine:
+- Cloud Functions:
