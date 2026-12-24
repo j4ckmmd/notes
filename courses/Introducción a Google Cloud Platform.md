@@ -29,9 +29,32 @@ Servicios de cómputo de la nube
 
 - Cloud Run Functions: Un servicio de de cómputo serverless (Sin servidores) para ejecutar pequeños fragmentos de código en respuesta a eventos o peticiones HTTP sin administrar servidores e infraestructura.
 
-Compute Engine - Infraestructura como servicio (IaaS)
+## Compute Engine - Infraestructura como servicio (IaaS)
 Tipos predefinidos o personalizados de máquinas:
 - CPU virtuales (núcleos) y memoria (RAM)
 - Discos persistentes: HDD, SSD Y SSD local
 - Herramientas de redes
 - Linux p Windows
+
+#### Características:
+- Metadatos de instancias
+- Secuencias de comandos de inicio
+
+- Redimensionamiento de máquinas
+  - Motor de recomendaciones para el tamaño de máquina óptimo
+  - Estadísticas de Stackdriver
+  - Nueva recomendación 24 horas después de crear o cambiar el tamaño de la VM
+
+- Balanceo de cargas global:
+  - Varias regiones para ofrecer disponibilidad
+
+- Interrumpible
+  - Hasta un 80% de descuento
+  - Sin ANS
+
+- Políticas de dispinibilidad:
+  - Migración activa
+  - Reinicio automático
+
+- Facturación por segundo
+  - Descuentos por uso constante
