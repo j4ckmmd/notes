@@ -58,3 +58,7 @@ Tipos predefinidos o personalizados de máquinas:
 
 - Facturación por segundo
   - Descuentos por uso constante
+
+<img width="1702" height="900" alt="image" src="https://github.com/user-attachments/assets/1cb2170f-f9c3-46c9-9d39-9493d16ddcc1" />
+
+<img width="1446" height="729" alt="image" src="https://github.com/user-attachments/assets/b605ee69-130a-42f2-a924-641399bd77e9" />
