@@ -38,11 +38,8 @@ Setear proyecto
 gcloud config set project {project_name}
 ```
 
-Establecer la zona predeterminanda de compute engine en Google Cloud para los comandos de gcloud
+Establecer la zona predeterminanda de **compute engine** en Google Cloud para los comandos de gcloud
 ```sh
 gcloud config set compute/zone {zone}
 ```
-- gcloud config set: establece una configuración.
-- compute/zone: configura la zona predeterminada de Compute Engine.
-- us-central1-f: zona ubicada en Iowa, Estados Unidos.
 
