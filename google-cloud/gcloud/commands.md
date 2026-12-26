@@ -50,5 +50,12 @@ gcloud config get compute/zone
 
 Crear un cluster de GKE (Google Kubernetes Engine)
 ```sh
-gcloud container clusters create fancy-cluster --num-nodes 3
+gcloud container clusters create {cluster_name} --num-nodes 3
+```
+```sh
+gcloud container clusters create {cluster_name} \
+  --num-nodes=1 \
+  --disk-type=pd-standard \
+  --disk-size=30 \
+  --region=us-east1
 ```
