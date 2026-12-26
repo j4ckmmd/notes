@@ -47,3 +47,8 @@ Obtener la zona predeterminada de **compute engine** en Google Cloud para los co
 ```sh
 gcloud config get compute/zone
 ```
+
+Crear un cluster de GKE (Google Kubernetes Engine)
+```sh
+gcloud container clusters create fancy-cluster --num-nodes 3
+```
