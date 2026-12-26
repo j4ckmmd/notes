@@ -43,3 +43,7 @@ Establecer la zona predeterminanda de **compute engine** en Google Cloud para lo
 gcloud config set compute/zone {zone}
 ```
 
+Obtener la zona predeterminada de **compute engine** en Google Cloud para los comandos de gcloud
+```sh
+gcloud config get compute/zone
+```
